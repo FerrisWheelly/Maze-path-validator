@@ -1,0 +1,6 @@
+# build output
+maze_validator
+*.o
+*.out
+*.exe
+.DS_Store
